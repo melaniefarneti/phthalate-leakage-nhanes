@@ -1,0 +1,6 @@
+step,n,excluded
+phthalates measured (any of 5),26740,0
++ measured BMI,26423,317
++ age >= 20,16532,9891
++ not pregnant,16035,497
+Main analytic sample,16035,0

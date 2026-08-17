@@ -1,0 +1,7 @@
+bmi_class,median_ugg,ci_low,ci_high,n
+Underweight,50.2,42.9,62.2,266
+Healthy weight,62.3,59.4,66.2,4513
+Overweight,68.4,64.7,72.0,5356
+Obesity class I,69.5,65.8,74.3,3340
+Obesity class II,67.1,60.4,73.2,1499
+Obesity class III,65.4,55.7,72.6,1061

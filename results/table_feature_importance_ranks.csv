@@ -1,0 +1,81 @@
+model,rank,feature_es,feature_en,domain
+Random forest,1,ict,Waist-to-height ratio,Anthropometry
+Random forest,2,circunferencia_brazo_cm,Arm circumference,Anthropometry
+Random forest,3,circunferencia_cintura_cm,Waist circumference,Anthropometry
+Random forest,4,edad,Age,Demographic
+Random forest,5,mgrasa_tronco,Trunk fat mass (DXA),DXA body composition
+Random forest,6,mgrasa_total,Total fat mass (DXA),DXA body composition
+Random forest,7,circunferencia_muslo_cm,Thigh circumference,Anthropometry
+Random forest,8,mgrasa_brazo_izquierdo,Left-arm fat mass (DXA),DXA body composition
+Random forest,9,circunferencia_pantorrilla_cm,Calf circumference,Anthropometry
+Random forest,10,mgrasa_brazo_derecho,Right-arm fat mass (DXA),DXA body composition
+Random forest,11,pliegue_cutaneo_subescapular_mm,Subscapular skinfold,Anthropometry
+Random forest,12,indice_cintura_talla,Waist-to-height ratio (raw),Anthropometry
+Random forest,13,nivel_educativo,Educational level,Demographic
+Random forest,14,pliegue_cutaneo_triceps_mm,Triceps skinfold,Anthropometry
+Random forest,15,puntuacion_perimetro_abdominal,Abdominal-girth risk score,Anthropometry
+Random forest,16,pgrasa_tronco,Trunk fat percentage (DXA),DXA body composition
+Random forest,17,mgrasa_pierna_izquierda,Left-leg fat mass (DXA),DXA body composition
+Random forest,18,mgrasa_pierna_derecha,Right-leg fat mass (DXA),DXA body composition
+Random forest,19,pgrasa_total,Total fat percentage (DXA),DXA body composition
+Random forest,20,mmagra_total,Total lean mass (DXA),DXA body composition
+LightGBM,1,ict,Waist-to-height ratio,Anthropometry
+LightGBM,2,circunferencia_brazo_cm,Arm circumference,Anthropometry
+LightGBM,3,edad,Age,Demographic
+LightGBM,4,circunferencia_muslo_cm,Thigh circumference,Anthropometry
+LightGBM,5,circunferencia_pantorrilla_cm,Calf circumference,Anthropometry
+LightGBM,6,circunferencia_cintura_cm,Waist circumference,Anthropometry
+LightGBM,7,mgrasa_total,Total fat mass (DXA),DXA body composition
+LightGBM,8,longitud_parte_superior_pierna_cm,Upper leg length,Anthropometry
+LightGBM,9,mgrasa_tronco,Trunk fat mass (DXA),DXA body composition
+LightGBM,10,pliegue_cutaneo_subescapular_mm,Subscapular skinfold,Anthropometry
+LightGBM,11,sangre_colesterol_ldl,Serum LDL cholesterol,Blood / clinical chemistry
+LightGBM,12,ac_dodecanoico,Dietary dodecanoic acid,Dietary intake
+LightGBM,13,orina_ftalato_monobencilo,Urinary mono-benzyl phthalate,Urinary phthalate metabolite
+LightGBM,14,sangre_ggt_superior_inferior,Serum GGT,Blood / clinical chemistry
+LightGBM,15,orina_molibdeno,Urinary molybdenum,Other urinary exposure marker
+LightGBM,16,orina_ftalato_monoetilo,Urinary mono-ethyl phthalate,Urinary phthalate metabolite
+LightGBM,17,prom_presion_arterial_sistolica,Systolic blood pressure,Blood / clinical chemistry
+LightGBM,18,pliegue_cutaneo_triceps_mm,Triceps skinfold,Anthropometry
+LightGBM,19,pgrasa_cabeza,Head fat percentage (DXA),DXA body composition
+LightGBM,20,prom_presion_arterial_diastolica,Diastolic blood pressure,Blood / clinical chemistry
+Stacking,1,ict,Waist-to-height ratio,Anthropometry
+Stacking,2,circunferencia_brazo_cm,Arm circumference,Anthropometry
+Stacking,3,edad,Age,Demographic
+Stacking,4,circunferencia_muslo_cm,Thigh circumference,Anthropometry
+Stacking,5,circunferencia_pantorrilla_cm,Calf circumference,Anthropometry
+Stacking,6,circunferencia_cintura_cm,Waist circumference,Anthropometry
+Stacking,7,longitud_parte_superior_pierna_cm,Upper leg length,Anthropometry
+Stacking,8,mgrasa_tronco,Trunk fat mass (DXA),DXA body composition
+Stacking,9,mgrasa_total,Total fat mass (DXA),DXA body composition
+Stacking,10,pliegue_cutaneo_subescapular_mm,Subscapular skinfold,Anthropometry
+Stacking,11,pliegue_cutaneo_triceps_mm,Triceps skinfold,Anthropometry
+Stacking,12,prom_presion_arterial_sistolica,Systolic blood pressure,Blood / clinical chemistry
+Stacking,13,prom_presion_arterial_diastolica,Diastolic blood pressure,Blood / clinical chemistry
+Stacking,14,sangre_colesterol_ldl,Serum LDL cholesterol,Blood / clinical chemistry
+Stacking,15,sangre_trigliceridos,Serum triglycerides,Blood / clinical chemistry
+Stacking,16,sangre_insulina,Serum insulin,Blood / clinical chemistry
+Stacking,17,pgrasa_cabeza,Head fat percentage (DXA),DXA body composition
+Stacking,18,sangre_colesterol_hdl,Serum HDL cholesterol,Blood / clinical chemistry
+Stacking,19,orina_ftalato_monoetilo,Urinary mono-ethyl phthalate,Urinary phthalate metabolite
+Stacking,20,pulso_60s,Pulse rate,Blood / clinical chemistry
+Soft voting,1,edad,Age,Demographic
+Soft voting,2,ict,Waist-to-height ratio,Anthropometry
+Soft voting,3,circunferencia_brazo_cm,Arm circumference,Anthropometry
+Soft voting,4,circunferencia_muslo_cm,Thigh circumference,Anthropometry
+Soft voting,5,circunferencia_cintura_cm,Waist circumference,Anthropometry
+Soft voting,6,circunferencia_pantorrilla_cm,Calf circumference,Anthropometry
+Soft voting,7,mgrasa_total,Total fat mass (DXA),DXA body composition
+Soft voting,8,mgrasa_tronco,Trunk fat mass (DXA),DXA body composition
+Soft voting,9,longitud_parte_superior_pierna_cm,Upper leg length,Anthropometry
+Soft voting,10,nivel_educativo,Educational level,Demographic
+Soft voting,11,puntuacion_perimetro_abdominal,Abdominal-girth risk score,Anthropometry
+Soft voting,12,pliegue_cutaneo_subescapular_mm,Subscapular skinfold,Anthropometry
+Soft voting,13,mmagra_total,Total lean mass (DXA),DXA body composition
+Soft voting,14,mmagra_tronco,Trunk lean mass (DXA),DXA body composition
+Soft voting,15,pgrasa_cabeza,Head fat percentage (DXA),DXA body composition
+Soft voting,16,raza_etnicidad,Race / ethnicity,Demographic
+Soft voting,17,pgrasa_tronco,Trunk fat percentage (DXA),DXA body composition
+Soft voting,18,mmagra_brazo_izquierdo,Left-arm lean mass (DXA),DXA body composition
+Soft voting,19,sangre_colesterol_hdl,Serum HDL cholesterol,Blood / clinical chemistry
+Soft voting,20,pliegue_cutaneo_triceps_mm,Triceps skinfold,Anthropometry

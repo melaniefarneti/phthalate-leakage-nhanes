@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived tables, please cite the preprint below."
+type: software
+title: "phthalate-leakage-nhanes"
+abstract: >
+  Code and result tables for a reanalysis of phthalate exposure and obesity in
+  NHANES 1999-2018, quantifying three data-leakage mechanisms (tautological
+  body-composition predictors, imputation circularity, and proxy-mediated
+  leakage) that inflate apparent predictive performance in common
+  machine-learning pipelines.
+authors:
+  - family-names: Farneti
+    given-names: "Melanie Belén"
+    affiliation: "Hospital Privado Universitario de Córdoba / IUCBC / CIMETSA, CONICET"
+  - family-names: Ceschin
+    given-names: "Danilo Guillermo"
+    affiliation: "Hospital Privado Universitario de Córdoba / IUCBC / CIMETSA, CONICET"
+license: MIT
+repository-code: "https://github.com/<ORG>/phthalate-leakage-nhanes"
+keywords:
+  - NHANES
+  - phthalates
+  - obesity
+  - data leakage
+  - machine learning
+  - reproducibility
+  - survey-weighted regression
+  - multiple imputation
+preferred-citation:
+  type: article
+  title: "Phthalate exposure and obesity in US adults: a small but robust association, and three leakage mechanisms that inflate it"
+  authors:
+    - family-names: Farneti
+      given-names: "Melanie Belén"
+    - family-names: Ceschin
+      given-names: "Danilo Guillermo"
+  year: 2026
+  notes: "Preprint; DOI to be assigned on release."

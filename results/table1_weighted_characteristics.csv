@@ -1,0 +1,3 @@
+"sample","n","pop_millions","age_mean","RIDAGEYR","female_pct","female","bmi_mean","BMXBMI","obese_pct","obese","pir_mean","INDFMPIR","mexam_pct","nhwhite_pct","nhblack_pct"
+"Main (5 metabolites, 1999-2018)",16035,207.7,46.9,0.22,51.1,0.51,28.7,0.09,36.4,0.59,3.01,0.031,7.9,68.3,11.2
+"Sensitivity (7 metabolites, 1999-2010)",9279,197.9,46.3,0.24,51.1,0.62,28.4,0.1,34.3,0.66,3.03,0.039,7.6,71,11.1

@@ -1,0 +1,4 @@
+sample,n,cycles,age_mean_sd,female_pct,BMI_mean_sd,overweight_or_obese_pct,MEP_median_ngmL,MBP_median_ngmL,creatinine_pct
+"Main (5 metabolites, 1999-2018)",16035,10,49.7 (17.9),50.1,29.0 (6.8),70.2,69.9,14.8,100.0
+"Sensitivity (7 metabolites, 1999-2010)",9279,6,49.8 (18.2),49.5,28.7 (6.5),69.6,114.6,19.7,100.0
+DXA subset (leakage analysis),8402,7,45.3 (16.6),49.5,28.7 (6.6),68.6,87.1,16.4,100.0

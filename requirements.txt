@@ -1,0 +1,12 @@
+# Versions the published tables and figures were produced under.
+# Python 3.13.15
+numpy==2.4.6
+pandas==3.0.5
+scipy==1.18.0
+scikit-learn==1.9.0
+matplotlib==3.11.1
+
+# Stage 3 (survey-weighted models) runs in R, not Python:
+#   R 4.5.3 with survey 4.5, tidyverse 2.0.0, jsonlite 2.0.0
+# run_all.py skips that stage with a warning if Rscript is not on PATH,
+# and the figures still render from the versioned tables in results/.

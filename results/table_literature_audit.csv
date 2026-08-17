@@ -1,0 +1,211 @@
+pmid,year,title,journal,outcome_is_obesity_or_bmi,uses_body_comp_predictor,mentions_survey_weights,mentions_imputation,mentions_leakage_check
+40717955,2025,Association of weight-adjusted waist index and body mass index with chronic low back pain in American adults: ,,False,yes,yes,no,no
+42180936,2026,The obesity paradox effect of triglyceride-glucose-body mass index (TyG-BMI) on all-cause mortality in patient,,False,yes,yes,no,no
+42050910,2026,A metabolic-inflammatory phenotype of pelvic floor dysfunction: A machine learning-based cross-sectional study,,False,yes,no,no,no
+40991182,2026,Combining body roundness index and triglyceride-glucose index to enhance MASLD prediction: insights from NHANE,,False,yes,no,no,no
+41731628,2026,Prediabetes and stroke risk in U.S. adults: a machine learning-based analysis with causal mediation insights.,,False,yes,no,no,no
+42415805,2026,Integrative and interpretable machine learning framework for early non-invasive detection of clinically signif,,False,yes,no,yes,no
+41372797,2025,Evaluating the predictive power of the body roundness index (BRI) versus traditional obesity measures for fema,,False,yes,no,no,no
+,2026,An Interpretable Machine Learning Framework for Predicting Metabolic Syndrome Using NHANES Biomarkers,,False,yes,no,no,no
+42410780,2026,Interpretable machine learning framework for frailty risk prediction using NHANES 2007-2018: A cross-sectional,,False,yes,no,no,no
+42440637,2026,Association between &lt;i&gt;Helicobacter pylori&lt;/i&gt; infection and MASLD: a cross-sectional study with i,,False,yes,no,no,no
+41334555,2025,Associations between body mass index and lung function using Z-scores: a nonlinear relationship and machine le,,False,yes,no,no,no
+41341688,2025,"Association between triglyceride glucose-body mass index and MASH, cardiovascular disease in MASLD patients: a",,False,yes,yes,no,no
+40660501,2025,A comprehensive analysis of BMI prediction using machine learning and biochemical markers: Insights from NHANE,,True,unclear,no,no,no
+42475303,2026,Automated Machine Learning Model for Non-Alcoholic Fatty Liver Disease Prediction and External Cohort Validati,,False,yes,no,no,no
+42180809,2026,Association and prognostic value of adiposity distribution indices for all-cause mortality in cardiovascular-k,,False,yes,no,no,no
+41280662,2025,Machine learning and Mendelian randomization identify key lifestyle factors in coronary heart disease: A NHANE,,False,yes,no,no,no
+40917432,2025,A machine learning model for predicting obesity risk in patients with diabetes mellitus: analysis of NHANES 20,,True,unclear,no,no,no
+42216320,2026,Association between fat mass index and depressive symptoms in U.S. adults: A cross-sectional analysis of NHANE,,False,yes,yes,no,no
+42152362,2026,Development and external validation of a malnutrition risk prediction model for elderly patients with stable c,,False,yes,no,no,no
+,2026,Divergent Cardiometabolic Comorbidity Patterns Between Physically Active and Inactive US Adults With Prediabet,,False,yes,no,no,no
+42208085,2026,Harnessing machine learning to decode dietary Impacts on cardiometabolic multimorbidity.,,False,yes,no,no,no
+40676536,2025,Explainable machine learning-driven models for predicting Parkinson's disease and its prognosis: obesity patte,,False,yes,no,no,no
+40687585,2025,Using Life's Essential 8 and heavy metal exposure to determine infertility risk in American women: a machine l,,False,yes,no,no,no
+41940630,2026,Internally Validated Logistic Regression Nomogram for Depressive Symptoms Risk Prediction in Middle-Aged and O,,False,yes,no,no,no
+42434310,2026,The association between estimated glucose disposal rate and self-reported diabetic retinopathy: evidence from ,,False,yes,no,no,no
+41013668,2025,Machine learning and nomogram prediction model to explore the relationship between monocyte-to-high-density li,,False,yes,yes,no,no
+39805501,2025,Exploring the triglyceride-glucose index's role in depression and cognitive dysfunction: Evidence from NHANES ,,False,yes,no,no,no
+41776685,2026,The value of triglyceride-glucose-body shape index (TyG-ABSI) in evaluating stroke: a multi-centre cross-secti,,False,yes,no,no,no
+41531742,2026,Inferring high-fat dietary patterns from electronic health record data using machine learning.,,False,yes,no,no,no
+42292917,2026,Development and external validation of an interpretable machine learning model for obesity-depression comorbid,,False,unclear,no,no,no
+42163348,2026,"Association between oxidative balance score and cardiometabolic multimorbidity: differential mortality, mediat",,False,yes,no,no,no
+40491714,2025,Associations between urinary and blood heavy metal exposure and heart failure in elderly adults: Insights from,,False,yes,no,no,no
+42251267,2026,Cross-population validation of the TyG-ABSI index as a novel predictor for chronic obstructive pulmonary disea,,False,yes,no,no,no
+41790690,2026,Body mass index and diet-related inflammation as predictors of sleep disorders: A cross-sectional study.,,False,yes,no,no,no
+42327374,2026,Machine Learning and SHAP Value Interpretation for Predicting Hepatic Steatosis Using Vibration-Controlled Tra,,False,yes,no,no,no
+41855358,2026,The Relationship between Sarcopenia and All-Cause and Cardiovascular Mortality Risk among Middle-Aged and Olde,,False,yes,yes,no,no
+40661678,2025,Machine learning prediction of metabolic dysfunction-associated fatty liver disease risk in American adults us,,False,yes,no,no,no
+42585069,2026,A Machine Learning-Based Model to Predict Overactive Bladder Risk Among US Women: Evidence From the National H,,False,yes,no,no,no
+40988252,2025,The association between metabolic score for visceral fat and asthma incidence risk: A machine learning analysi,,False,yes,no,no,no
+41654856,2026,Explainable machine learning for depression risk prediction in adults with obesity: development of an online t,,False,unclear,no,no,no
+41230156,2025,Body mass index mediates the association between heavy metal exposure and overactive bladder risk: insights fr,,False,yes,no,no,no
+41138291,2026,Environmental chemical factors associated with human biological age acceleration: an interpretable machine lea,,False,yes,no,no,no
+,2025,The Mediating Role of Insulin Resistance in Obesity and The Alpha-1 Acid Glycoprotein Association in Women: An,,False,yes,yes,no,no
+42216333,2026,Machine learning identifies traffic-related pollutant mixtures as potential factors suggestive of association ,,False,yes,yes,no,no
+40475202,2025,The impact of multipollutant exposure on hepatic steatosis: a machine learning-based investigation into multip,,False,no,no,no,no
+41555416,2026,Unveiling the relationship between stress-hyperglycemia ratio and cardiometabolic multimorbidity risk using in,,False,yes,yes,no,no
+41950976,2026,Enhancing prediabetes and diabetes detection through a machine learning-enabled self-assessment approach.,,False,yes,no,no,no
+41340073,2025,Multi-omics integrated analysis identifies causal risk factors and therapeutic targets for diabetic retinopath,,False,yes,yes,no,no
+41814274,2026,The association between ZJU index and kidney stone risk: a machine learning approach on NHANES 2007-2018.,,False,yes,yes,no,no
+42363498,2026,An interpretable predictive model for depression risk in diabetic patients: A web-based application using NHAN,,False,yes,no,no,no
+42044662,2026,Contemporary Trends in Calcium Levels and Related Clinical Conditions: A Two Decade Analysis of U.S. National ,,False,no,no,no,no
+40403686,2025,Development and validation of an interpretable machine learning model for predicting hyperuricemia risk: Based,,False,yes,no,no,no
+,2026,Predictive Value of Nutritional and Inflammatory Factors for Liver Fibrosis Stage Classification Among HBV-Exp,,False,yes,no,no,no
+41957753,2026,Physical activity and sitting time as correlates of cardiometabolic multimorbidity risk in U.S. adults: an exp,,False,yes,yes,no,no
+41059231,2025,The relationship between number of pregnancies and serum 25-hydroxyvitamin D levels in women with a prior preg,,False,yes,no,no,no
+40730969,2025,The application and predictive value of the weight-adjusted-waist index in BC prevalence assessment: a compreh,,False,yes,no,no,no
+40218080,2025,Association Between the Nutritional Inflammatory Index and Obstructive Sleep Apnea Risk: Insights from the NHA,,False,yes,no,no,no
+42363501,2026,Machine learning-based early kidney stone risk classification in diabetic-hypertensive patients using obesity ,,False,yes,no,no,no
+40701837,2025,The Association of Periodontal Inflammation and Systemic Health Indicators: A Machine Learning Approach.,,False,yes,no,no,no
+41223197,2025,Machine learning-based prediction of metabolic dysfunction-associated steatotic liver disease using National H,,False,yes,no,no,no
+41473241,2025,Development and external validation of machine-learning based models to predict diabetic foot ulcer in diabete,,False,yes,no,no,no
+42462349,2026,The Triglyceride Glucose-a Body Shape Index: A Novel Composite Index for Prediction of Periodontitis Risk.,,False,yes,yes,no,no
+40632325,2025,Machine learning-based online web calculator predicts the risk of sarcopenic obesity in older adults.,,False,yes,no,yes,no
+41081817,2026,Frailty is Independently Associated with Stress Urinary Incontinence in Women: A SHAP-Enhanced Machine Learnin,,False,yes,no,no,no
+40706473,2025,Associations Between Thyroid Function and Periodontitis: A Machine Learning Approach Using NHANES.,,False,yes,no,no,no
+,2025,Non-Traditional Lipid Ratios Predict Cardiovascular-Kidney-Metabolic Syndrome: Insights from Machine Learning ,,False,yes,no,no,no
+41225317,2025,The association between social factors and migraine or severe headache in men: a secondary analysis of nationa,,False,no,no,no,no
+40301848,2025,Development and validation of machine learning models for predicting low muscle mass in patients with obesity ,,False,yes,no,no,no
+41158437,2025,Predicting Mild Cognitive Impairment in Type 2 Diabetes: A Machine Learning Approach.,,False,yes,no,no,no
+42582443,2026,Sex differences in the association of the CRP-TyG index with coronary artery disease and long-term mortality i,,False,yes,no,no,no
+41784346,2026,Early detection of low lean mass in adults using machine learning: a primary care-oriented approach.,,False,yes,no,no,no
+41496456,2026,Development and interpretation prediction model for depressive symptoms in patients with chronic kidney diseas,,False,yes,no,no,no
+,2025,A Metabolic-Inflammatory Phenotype of Pelvic Floor Dysfunction: A Machine Learning-Based Discovery in a Nation,,False,yes,no,no,no
+41056307,2025,Estimated glucose disposal rate predicts frailty through diabetes: Evidence from machine learning and mediatio,,False,yes,no,no,no
+41013410,2025,Developing an interpretable machine learning model for easily detecting insulin resistance among breast cancer,,False,yes,no,no,no
+40229697,2025,Machine learning-based disease risk stratification and prediction of metabolic dysfunction-associated fatty li,,False,yes,no,no,no
+41661492,2026,Prediction of metabolically healthy obesity based on dietary nutrients: a comparative analysis of six machine ,,False,yes,no,no,no
+40669588,2025,Machine learning-driven clinical decision support for low bone mineral density: A web-based prediction model w,,False,yes,no,no,no
+39860464,2025,Exploring Predictors of Type 2 Diabetes Within Animal-Sourced and Plant-Based Dietary Patterns with the XGBoos,,False,yes,no,no,no
+,2025,Application of Explainable AI (XAI) in Periodontal Disease Risk Assessment,,False,yes,no,no,no
+39881352,2025,The triglyceride-glucose index and its obesity-related derivatives as predictors of all-cause and cardiovascul,,False,yes,no,no,no
+,2026,"Predicting Panic Disorder with Socioeconomic, Physiological, and Behavioral Markers: A Machine Learning and Ex",,False,yes,no,no,no
+39239686,2024,Association of N-terminal pro-B natriuretic peptide with all-cause mortality and cardiovascular mortality in o,,False,yes,no,no,no
+,2025,Metabolic Subphenotypes of Obstructive Sleep Apnea: NHANES 2017-2020 (pre-pandemic),,False,yes,no,no,no
+41137987,2025,Development of an explainable machine learning asthma prediction model using serum brominated flame retardants,,False,yes,no,no,no
+41007166,2025,Exploring Sarcopenic Obesity in the Cancer Setting: Insights from the National Health and Nutrition Examinatio,,False,yes,no,no,no
+41451398,2026,Protector role of muscle quality against diabetes in non-elderly U.S. adults.,,False,yes,no,no,no
+40977978,2025,Advanced lung cancer inflammation index as a new predictor for colon cancer in elderly patients: an NHANES-bas,,False,yes,no,no,no
+40817251,2025,Development and multi-cohort validation of a machine learning-based simplified frailty assessment tool for cli,,False,yes,no,no,no
+42379108,2026,High-quality dietary patterns reduce risk of advanced cardiovascular-kidney-metabolic syndrome: A cross-sectio,,False,unclear,no,no,no
+38972052,2025,Development and evaluation of interpretable machine learning regressors for predicting femoral neck bone miner,,False,yes,no,yes,no
+41580827,2026,Construction of an interpretable machine learning model for predicting gestational diabetes mellitus based on ,,False,yes,no,no,no
+40442859,2025,Application of machine learning algorithms in osteoporosis analysis based on cardiovascular health assessed by,,False,yes,no,no,no
+41803825,2026,Comprehensive evaluation of triglyceride glucose index-a body shape index (TyG-ABSI) for incident peripheral a,,False,yes,no,no,no
+40745581,2025,METS-VF as a novel predictor of gallstones in U.S. adults: a cross-sectional analysis (NHANES 2017-2020).,,False,yes,yes,no,no
+40275073,2025,Constructing machine learning-based risk prediction model for osteoarthritis in population aged 45 and above: ,,False,yes,no,no,no
+42191513,2026,Metabolic Health is Highly Predictive of Chronic Pain Among Non-Obese Adults: Evidence from the NHANES and CHA,,False,yes,no,no,no
+41936173,2026,Multi-omics and machine learning reveal a critical mediator of PRKCA in quercetin-mediated protection against ,,False,yes,no,no,no
+41794688,2026,Association between the oxidative balance score and depressive symptoms in adults with metabolic syndrome: a c,,False,no,no,no,no
+39863763,2025,Machine Learning-Based predictive model for adolescent metabolic syndrome: Utilizing data from NHANES 2007-201,,False,yes,no,no,no
+42041274,2026,Biomechanical Phenotyping of Forced Expiration for Precision Pulmonary Rehabilitation: A Machine Learning Appr,,False,yes,no,no,no
+,2025,Neutrophil Lymphocyte Ratio for Assessing Severity of Acute Pancreatitis,,False,yes,no,no,no
+40100868,2025,Machine learning for predicting metabolic-associated fatty liver disease including NHHR: a cross-sectional NHA,,False,yes,yes,no,no
+40634937,2025,The association of life's essential 8 with prevalence of chronic respiratory diseases in adults: insights from,,False,yes,no,no,no
+42326999,2026,"Predictive model of sarcopenia in chronic kidney disease: an integrated approach of bioinformatics, machine le",,False,yes,no,no,no
+40295249,2025,Association between oxidative balance score and asthma course in the American children: A cross-sectional anal,,False,yes,no,no,no
+,2025,Machine-learning prediction of depression in chronic kidney disease: development and internal validation using,,False,yes,no,no,no
+39243515,2024,Obesity prediction: Novel machine learning insights into waist circumference accuracy.,,False,unclear,no,no,no
+,2026,Unravelling the Complexity Gap: A Mechanistic Investigation of Machine Learning  Classification in Panic Disor,,False,yes,no,no,no
+,2026,Life-Stage Heterogeneity in the Mental Health Treatment Gap: An Unsupervised Machine Learning Profiling of Sym,,False,yes,no,no,no
+40597284,2025,Nonlinear association between visceral fat metabolism score and heart failure: insights from LightGBM modeling,,False,yes,yes,no,no
+41935737,2026,Central obesity measured by weight-adjusted waist index is associated with lean MASLD.,,False,yes,yes,no,no
+41870948,2026,Associations between 12 insulin resistance surrogates with metabolic dysfunction-associated steatotic liver di,,False,yes,no,no,no
+41451124,2025,The critical role of inflammation in osteoporosis prediction unveiled by a machine learning framework integrat,,False,unclear,no,no,no
+39911297,2025,Relative Fat Mass and Physical Indices as Predictors of Gallstone Formation: Insights From Machine Learning an,,False,yes,no,no,no
+40663940,2025,Exploring the potential associations between single and mixed volatile compounds and preserved ratio impaired ,,False,yes,no,no,no
+41334340,2025,Multidimensional dietary assessment and interpretable machine learning models predict the risk of prediabetes/,,False,yes,no,yes,no
+,2025,Unraveling the Complexity Gap: A Mechanistic Investigation of Machine Learning Classification in Panic Disorde,,False,yes,no,no,no
+40988175,2025,Determining the association of C-reactive-protein-triglyceride-glucose index and diabetes using machine learni,,False,yes,yes,no,no
+40212718,2025,Association of composite dietary antioxidant index and endometriosis risk in reproductive-age women: a cross-s,,False,yes,yes,no,no
+40205698,2025,Positive Association Between the Cardiometabolic Index and the Risk of Male Biochemical Androgen Deficiency in,,False,yes,no,no,no
+40687130,2025,Associations between exposure to heavy metal and sarcopenia prevalence: a cross-sectional study using NHANES d,,False,yes,no,no,no
+,2025,How Much Is Too Much? Dose-Dependent Gallstone Risk from Weight Loss and the Role of Serum Cholesterol: Eviden,,False,yes,no,no,no
+39060945,2024,An analysis of the potential association between obstructive sleep apnea and osteoporosis from the perspective,,False,yes,yes,no,no
+42532220,2026,Cardiovascular risks of plastic-associated chemicals: Integrating mixture modeling and SHAP-explained machine ,,False,no,no,no,no
+40066004,2025,Identifying major depressive disorder among US adults living alone using stacked ensemble machine learning alg,,False,yes,no,no,no
+,2025,"Associations Between Physical Activity, Bone Mineral Density, and Low Bone Mass in U.S. Adolescents Aged 12–19",,False,yes,no,no,no
+37131277,2023,Building Machine Learning Models to Correct Self-Reported Anthropometric Measures.,,True,yes,no,no,no
+39618815,2024,The negative linear relationship between oxidative balance scores and constipation: a cross-sectional study fr,,False,yes,no,no,no
+41074066,2025,Investigating the role of depression in obstructive sleep apnea and predicting risk factors for OSA in depress,,False,yes,yes,no,no
+39593076,2024,Identification and optimization of relevant factors for chronic kidney disease in abdominal obesity patients b,,False,yes,no,no,no
+41734627,2026,Environmental toxicant exposure and diabetes risk: An exposome-wide association study integrating mixture effe,,False,unclear,no,no,no
+41138643,2026,Refine XGBoost with SHAP explainability for non-invasive early detection of diabetic kidney disease: Estimated,,False,yes,no,no,no
+41132116,2026,Association between social determinants of health and asthma: a cross-sectional analysis based on NHANES data.,,False,unclear,no,no,no
+41345827,2025,Machine learning-based prediction of atherosclerotic cardiovascular disease risk in adults with diabetes or pr,,False,yes,no,no,no
+40529828,2025,The association of obesity and lipid-related indicators with all-cause and cardiovascular mortality risks in p,,False,yes,no,no,no
+41163192,2025,Non-linear association between Life's Essential 8 and diabetic retinopathy: mediating role of depression in US,,False,yes,yes,no,no
+,2024,Constructing Machine Learning-Based Risk Prediction Model for Osteoarthritis in Population Aged 45 and Above (,,False,yes,no,no,no
+42305345,2026,Machine learning predicts diabetes risk in high-risk populations: analysis of National Health and Nutrition Ex,,False,yes,no,no,no
+41585803,2025,Development and external validation of models to improve prediction of osteoporosis in elderly women: interpre,,False,yes,no,no,no
+40740644,2025,Oxidative balance score predicts chronic kidney disease risk in overweight adults: a NHANES-based machine lear,,False,yes,yes,no,no
+39939537,2025,Development and validation of a new diagnostic prediction model for NAFLD based on machine learning algorithms,,False,yes,no,no,no
+37198237,2023,Development and validation of a prediction equation for body fat percentage from measured BMI: a supervised ma,,False,yes,no,no,no
+41783890,2026,Using Large Language Models to Predict Advanced Liver Fibrosis in Metabolic Dysfunction-Associated Steatotic L,,False,yes,no,no,no
+40313792,2025,A Biomarker-Driven and Interpretable Machine Learning Model for Diagnosing Diabetes Mellitus.,,False,yes,no,no,no
+41346979,2025,Development and validation of an interpretable machine learning model for predicting low muscle mass in patien,,False,yes,no,no,no
+,2025,Association between total dietary sugar intake and gallstones in Americans: a study based on machine learning,,False,yes,no,no,no
+,2025,"Association between sleep duration, depression and gynecological cancer in the United States: a national healt",,False,yes,no,no,no
+,2024,A Comprehensive Study on the Impact of Hypertension on Bone Metabolism Abnormalities Based on NHANES Data and ,,False,yes,no,no,no
+40935595,2025,Finding the Optimal Number of Splits and Repetitions in Double Cross-Fitting Targeted Maximum Likelihood Estim,,False,unclear,no,no,no
+38259742,2023,A machine learning model to predict the risk of depression in US adults with obstructive sleep apnea hypopnea ,,False,yes,no,no,no
+40611010,2025,Construction and validation of a risk prediction model for chronic obstructive pulmonary disease (COPD): a cro,,False,yes,no,no,no
+41882190,2026,Association between total dietary sugar intake and gallstones in Americans.,,False,yes,no,no,no
+39516271,2024,Development and validation of a prediction model for ED using machine learning: according to NHANES 2001-2004.,,False,yes,no,no,no
+,2025,Internal and External Validation of Machine Learning Algorithms Versus FINDRISC for Incident Type 2 Diabetes: ,,False,yes,no,no,no
+39962516,2025,Prediction of depressive disorder using machine learning approaches: findings from the NHANES.,,False,yes,no,no,no
+38820332,2024,Application of a transparent artificial intelligence algorithm for US adults in the obese category of weight.,,True,yes,no,no,no
+39487401,2024,Using interpretable machine learning methods to identify the relative importance of lifestyle factors for over,,True,no,no,no,no
+41299785,2025,Association of the dietary index for gut microbiota with metabolic syndrome and its components combining inter,,False,yes,yes,yes,no
+41547726,2026,Association of depressive symptoms with systemic immune-inflammation index and platelet parameters among survi,,False,no,no,yes,no
+,2024,Exploring Predictors of Diabetes Within Animal and Plant-Based Dietary Patterns with the XGBoost Machine Learn,,False,yes,no,no,no
+39993081,2025,Threshold effect of non-high-density lipoprotein to high-density lipoprotein cholesterol ratio and hypertensio,,False,yes,no,no,no
+40132236,2025,Development and validation of explainable machine learning models for female hip osteoporosis using electronic,,False,yes,no,no,no
+,2025,"Comprehensive, Transparent, and Fair Machine Learning Models for Hypertension Risk Prediction: Benchmarking Wi",,False,yes,no,no,no
+40570004,2025,Effect of the exposure to brominated flame retardants on hyperuricemia using interpretable machine learning al,,False,yes,yes,no,no
+38329808,2024,"Association between sleep duration, depression and breast cancer in the United States: a national health and n",,False,yes,no,no,no
+40187231,2025,Machine learning-based prediction of hearing loss: Findings of the US NHANES from 2003 to 2018.,,False,yes,no,no,no
+41904528,2026,Association between triglyceride-glucose index and related indicators with heart failure-related mortality in ,,False,yes,no,no,no
+40269465,2025,Exploring the Impact of PA and Sedentary Behavior on Gout Risk in Hyperuricemia: Insights From Machine Learnin,,False,yes,no,no,no
+35979456,2022,Identification for heavy metals exposure on osteoarthritis among aging people and Machine learning for predict,,False,yes,no,no,no
+40328025,2025,Enhancing osteoporosis risk prediction using machine learning: A holistic approach integrating biomarkers and ,,False,yes,no,no,no
+40696672,2025,Nutritional intake and health status of populations and the relationship between diet and oral ulcers: A cross,,False,no,no,no,no
+39826906,2025,Comparative Study of Frailty Assessment Measures in Predicting All-Cause Mortality: Insights From NHANES.,,False,yes,no,no,no
+39788507,2024,Machine learning-driven risk assessment of coronary heart disease: Analysis of NHANES data from 1999 to 2018.,,False,yes,no,no,no
+40739270,2025,Association between atherogenic index of plasma and hypertension combined with diabetes mellitus in United Sta,,False,yes,no,no,no
+39755736,2025,Development and validation of a new nomogram for self-reported OA based on machine learning: a cross-sectional,,False,yes,no,no,no
+38726233,2024,Application of machine learning algorithms to identify people with low bone density.,,False,yes,no,no,no
+39118100,2024,The association between Weight-adjusted-Waist Index (WWI) and cognitive function in older adults: a cross-sect,,False,yes,no,no,no
+39604876,2024,Effects of caffeine on accelerometer measured sleep and physical activity among older adults under free-living,,False,no,yes,no,no
+37090441,2023,Development and validation of an insulin resistance model for a population without diabetes mellitus and its c,,False,yes,no,no,no
+38817878,2024,Possible non-linear relation between prostate specific antigen and vitamin D: a machine learning study based o,,False,yes,no,no,no
+38524635,2024,Phthalate metabolites and sex steroid hormones in relation to obesity in US adults: NHANES 2013-2016.,,True,unclear,yes,no,no
+39901185,2025,Unlocking the link: predicting cardiovascular disease risk with a focus on airflow obstruction using machine l,,False,yes,no,no,no
+36758959,2023,"Machine Learning Prediction of Objective Hearing Loss With Demographics, Clinical Factors, and Subjective Hear",,False,yes,no,no,no
+40319236,2025,Association between life's crucial 9 and lung health: a population-based study.,,False,yes,no,no,no
+35365931,2022,Predicting NAFLD prevalence in the United States using National Health and Nutrition Examination Survey 2017-2,,False,yes,no,no,no
+37612646,2023,"Identifying depression in the United States veterans using deep learning algorithms, NHANES 2005-2018.",,False,yes,no,no,no
+38512423,2025,Race/Ethnicity and Other Predictors of Early-Onset Type 2 Diabetes Mellitus in the US Population.,,False,yes,yes,no,no
+38091680,2024,Exploring the association between two groups of metals with potentially opposing renal effects and renal funct,,False,no,no,no,no
+37419778,2023,Association of Serum Vitamin D With Periodontal Disease.,,False,no,yes,no,no
+39831938,2025,Biological aging traits mediate the association between cardiovascular health levels and all-cause and cardiov,,False,yes,no,no,no
+38449846,2024,Machine learning-based prediction of vitamin D deficiency: NHANES 2001-2018.,,False,yes,no,no,no
+,2024,Association between caffeine intake and fractional exhaled nitric oxide (FENO) in asthmatic children: NHANES 2,,False,yes,no,no,no
+37736023,2023,Development of a convenient and effective hypertension risk prediction model and exploration of the relationsh,,False,yes,no,no,no
+36641929,2023,Predicting depressive symptoms in middle-aged and elderly adults using sleep data and clinical health markers:,,False,yes,no,no,no
+37775054,2023,A methodological study of exposome based on an open database: Association analysis between exposure to metal m,,False,no,no,no,no
+36418130,2022,Phenotypes of non-alcoholic fatty liver disease (NAFLD) and all-cause mortality: unsupervised machine learning,,False,yes,no,no,no
+,2024,Development and validation of a new nomogram for OA based on machine learning,,False,yes,no,no,no
+37168867,2023,High density lipoprotein-cholesterol is inversely associated with blood eosinophil counts among asthmatic adul,,False,yes,no,no,no
+39781526,2025,Global trends and risk factors in gastric cancer: a comprehensive analysis of the Global Burden of Disease Stu,,False,unclear,no,no,no
+35657782,2022,Assessing the use of prescription drugs and dietary supplements in obese respondents in the National Health an,,False,yes,no,no,no
+32433694,2020,Artificial intelligence may offer insight into factors determining individual TSH level.,,False,yes,no,no,no
+38666756,2024,A Comprehensive Youth Diabetes Epidemiological Data Set and Web Portal: Resource Development and Case Studies.,,False,yes,no,no,no
+,2021,Assessing the Use of Prescription Drugs in Obese Respondents in the National Health and Nutrition Examination ,,False,yes,no,no,no
+35889789,2022,Development and Validation of an Insulin Resistance Model for a Population with Chronic Kidney Disease Using a,,False,yes,no,no,no
+35477908,2023,The steatosis-associated fibrosis estimator (SAFE) score: A tool to detect low-risk NAFLD in primary care.,,False,yes,no,no,no
+33918760,2021,Does Physical Activity Predict Obesity-A Machine Learning and Statistical Method-Based Analysis.,,True,unclear,no,no,no
+32028323,2020,Validation of Questionnaire-based Case Definitions for Chronic Obstructive Pulmonary Disease.,,False,yes,no,no,no
+32699108,2020,Clinical characterization of data-driven diabetes subgroups in Mexicans using a reproducible machine learning ,,False,yes,no,no,no
+,2021,"Trends in Diabetes Subgroups and Their Risk for All-Cause, Cardiovascular Disease and Diabetes-Specific Mortal",,False,yes,yes,no,no

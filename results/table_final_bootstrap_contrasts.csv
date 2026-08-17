@@ -1,0 +1,4 @@
+comparison,auc_hi,auc_lo,delta_auc,ci_lo,ci_hi,excludes_zero
+Phthalates add to demographics,0.6496,0.6333,0.0164,0.0097,0.023,True
+Real vs permuted phthalates,0.6496,0.6273,0.0224,0.0155,0.0291,True
+Phthalates alone vs chance-equivalent demo,0.5563,0.6333,-0.0769,-0.0896,-0.0641,True
